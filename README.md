@@ -26,6 +26,6 @@ to the front, or none) and how many minutes before (1 to 15). They apply to Powe
 
 ## For agents
 
-The plugin brings `deck_add_app_timer` and `deck_cancel_app_timer` to Deck's MCP server. An agent
+The plugin brings `add_app_timer` and `cancel_app_timer` to Deck's MCP server. An agent
 can close an app after a number of minutes or at a time, including at a time on chosen days of the
-week, every week. `deck_list` shows each timer with the id that cancels it.
+week, every week. `schedules_list` shows each timer with the id that cancels it.
