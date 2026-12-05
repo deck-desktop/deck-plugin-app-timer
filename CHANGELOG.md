@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0 (unreleased)
+
+- Its MCP tools lost the `deck_` prefix: `add_app_timer`, `cancel_app_timer` (was
+  `deck_add_app_timer`, `deck_cancel_app_timer`). An "always allow" rule saved for an old name needs
+  adding again. Needs Deck 1.24.0.
+
 ## 1.3.0 (2026-11-01)
 
 - Runs on Linux, where a timer closes a program by its process name. Needs Deck 1.15.0.
