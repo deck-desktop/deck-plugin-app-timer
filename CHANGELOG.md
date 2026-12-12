@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.4.0 (unreleased)
+## 1.4.0 (2026-12-12)
 
 - Its MCP tools lost the `deck_` prefix: `add_app_timer`, `cancel_app_timer` (was
   `deck_add_app_timer`, `deck_cancel_app_timer`). An "always allow" rule saved for an old name needs
