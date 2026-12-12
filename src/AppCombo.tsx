@@ -78,7 +78,7 @@ export function AppCombo({
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: at.up ? 4 : -4 }}
               transition={{ duration: 0.12 }}
-              className="scroll-thin fixed z-[120] max-h-48 overflow-y-auto rounded-[10px] border border-subtle bg-card p-1.5 shadow-2xl"
+              className="scroll-thin fixed z-[120] max-h-48 overflow-y-auto rounded-[8px] border border-subtle bg-card p-1.5 shadow-2xl"
               style={{ left: at.left, width: at.width, top: at.top, bottom: at.bottom }}
             >
               {filtered.map((a) => (

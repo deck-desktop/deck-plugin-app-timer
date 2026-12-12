@@ -3,7 +3,7 @@ var module = "app-closer";
 function register(server, deck) {
   const { z, ok, weekday, readJson, writeJson, newId, nextFire } = deck;
   server.tool(
-    "deck_add_app_timer",
+    "add_app_timer",
     "Schedule an app to close. Either delayMinutes (one-time) OR atTime 'HH:mm'. Recurring needs atTime + days.",
     {
       target: z.string().describe("the app's process name, e.g. chrome.exe on Windows, firefox on Linux"),
@@ -48,8 +48,8 @@ function register(server, deck) {
     }
   );
   server.tool(
-    "deck_cancel_app_timer",
-    "Cancel a timer by id (from deck_list).",
+    "cancel_app_timer",
+    "Cancel a timer by id (from schedules_list).",
     { id: z.string() },
     async ({ id }) => {
       const f = readJson(module, { jobs: [] });
