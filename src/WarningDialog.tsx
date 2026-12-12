@@ -22,7 +22,7 @@ export function WarningDialog({
           onClick={onDismiss}
         >
           <motion.div
-            className="w-[380px] overflow-hidden rounded-[12px] border border-subtle bg-card shadow-2xl"
+            className="w-[380px] overflow-hidden rounded-[8px] border border-subtle bg-card shadow-2xl"
             initial={{ scale: 0.9, opacity: 0, y: 10 }}
             animate={{ scale: 1, opacity: 1, y: 0 }}
             exit={{ scale: 0.95, opacity: 0, y: 6 }}
