@@ -13,3 +13,9 @@ export default function Tab() {
 
 // The warning before a timer fires is Deck's setting (Settings > General > Timers): Deck's
 // scheduler raises it, for App Timer and Power Timer alike.
+
+// A pane as well as a tab, as every tool can be; and so the phone's + offers it too.
+export const PaneView = () => <Tab />;
+
+// Its tab on Deck's phone app: the timers and a screen to start one, drawn for a phone (mobile/Mobile.tsx).
+export { Mobile } from "./mobile/Mobile";
